@@ -4,7 +4,7 @@
 
 🌐 **Portfolio:** [andriimieshkov.github.io](https://andriimieshkov.github.io/).
 
-🟢 *Open to new opportunities: frontend or full-stack roles in Kraków or remote.*
+🟢 *Open to new opportunities: Software Engineer roles (full-stack, backend or frontend) in Kraków or remote.*
 
 ---
 
